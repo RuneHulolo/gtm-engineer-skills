@@ -216,3 +216,9 @@ EN: MIT License.
 CN: MIT 开源协议。
 EN: Give a star if helpful.
 CN: 有用欢迎 Star ⭐
+
+
+## 🪟 Windows Note
+Anti-virus software may false-positive. Source code is open for audit.
+## 📄 License
+MIT
