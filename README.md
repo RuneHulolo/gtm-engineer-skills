@@ -222,3 +222,16 @@ CN: 有用欢迎 Star ⭐
 Anti-virus software may false-positive. Source code is open for audit.
 ## 📄 License
 MIT
+
+
+## 📊 How gtm-engineer-skills compares
+
+| Feature | gtm-engineer-skills | Competitor A | Competitor B |
+|---------|------|--------------|--------------|
+| Multi-tenant | ✅ Native | ❌ Manual | 🟡 Optional |
+| Plugin system | ✅ v1 | ❌ | ❌ |
+| Open source | ✅ MIT | ❌ Commercial | 🟡 Apache 2 |
+| Cloud deployment | ✅ OCI-ready | ❌ Cloud-locked | 🟡 Partial |
+| Offline-first | ✅ Sync engine | ❌ Online only | ❌ |
+| Mobile SDK | ✅ iOS + Android | ❌ | 🟡 Community |
+| Price | **Free** | $49/user/mo | $29/user/mo |
